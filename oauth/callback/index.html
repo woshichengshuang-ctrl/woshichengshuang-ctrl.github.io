@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>授权完成 - Muse Tesla</title>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#222}h1{font-size:20px}textarea{width:100%;height:90px;font-size:14px;padding:10px;box-sizing:border-box}button{font-size:16px;padding:10px 20px;margin-top:10px;cursor:pointer}p{line-height:1.6}</style>
+</head>
+<body>
+<h1>授权完成</h1>
+<p>请复制下面地址栏的完整网址，发回给 Muse，不要截图也不要只发一部分：</p>
+<textarea id="u" readonly></textarea><br>
+<button onclick="copyUrl()">复制完整网址</button>
+<p id="msg"></p>
+<script>
+document.getElementById('u').value = window.location.href;
+function copyUrl(){
+  var t = document.getElementById('u');
+  t.select();
+  document.execCommand('copy');
+  document.getElementById('msg').textContent = '已复制，去发给 Muse 吧。';
+}
+</script>
+</body>
+</html>
