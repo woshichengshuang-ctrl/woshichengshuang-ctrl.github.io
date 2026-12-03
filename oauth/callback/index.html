@@ -12,6 +12,17 @@
 <textarea id="u" readonly></textarea><br>
 <button onclick="copyUrl()">复制完整网址</button>
 <p id="msg"></p>
+<hr>
+<h1>换取令牌</h1>
+<p>下面这个表单把授权码换成访问令牌（字段留空，由浏览器填写后提交）：</p>
+<form id="tok" method="post" action="https://auth.tesla.cn/oauth2/v3/token">
+<label>grant_type <input name="grant_type" value="authorization_code" readonly></label><br><br>
+<label>code <input name="code" value="" size="60"></label><br><br>
+<label>client_id <input name="client_id" value="" size="60"></label><br><br>
+<label>client_secret <input name="client_secret" value="" size="60"></label><br><br>
+<label>redirect_uri <input name="redirect_uri" value="https://woshichengshuang-ctrl.github.io/oauth/callback" readonly size="60"></label><br><br>
+<button type="submit">换取令牌</button>
+</form>
 <script>
 document.getElementById('u').value = window.location.href;
 function copyUrl(){
